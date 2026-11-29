@@ -1,11 +1,11 @@
 {
-  "versionCode": 133,
-  "versionName": "3.9.89",
-  "notes": "Films et séries : quand l'image se fige mais que le son continue, l'image repart toute seule en 3 s. Fichiers .ts (animés) mieux lus.",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.89-mibox.apk",
+  "versionCode": 134,
+  "versionName": "3.9.90",
+  "notes": "Films et séries : l'image figée (son qui continue) est mieux repérée et relancée toute seule. Le Diagnostic note ce que la box fait de la vidéo.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.90-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.89-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.89-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.90-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.90-googletv.apk"
   },
   "phone": {
     "versionCode": 111,
