@@ -1,7 +1,7 @@
 {
   "versionCode": 105,
   "versionName": "3.9.61",
-  "notes": "Barre d'avancement forcée sur les films qui n'en avaient pas : on peut maintenant avancer et reculer. Badge replay rond et jaune dans le bandeau des chaînes.",
+  "notes": "Barre d'avancement forcée sur les films qui n'en avaient pas : on peut maintenant avancer et reculer. Badge replay rond et jaune dans le bandeau des chaînes. « Même genre » plus précis.",
   "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.61-mibox.apk",
   "apks": {
     "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.61-mibox.apk",
