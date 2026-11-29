@@ -1,11 +1,11 @@
 {
-  "versionCode": 112,
-  "versionName": "3.9.68",
-  "notes": "Chaînes sans guide (NRJ 12, Box Office, Oranger…) : « Programme non communiqué par la chaîne ». Comprend la 3.9.67 : plus aucun logo manquant, guide des versions SD, Ciné+ OCS.",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.68-mibox.apk",
+  "versionCode": 113,
+  "versionName": "3.9.69",
+  "notes": "Aperçu du Direct : l'image est toujours entière, plus rien de coupé en haut ni en bas. Comprend la 3.9.68 : « Programme non communiqué par la chaîne » pour les chaînes sans guide.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.69-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.68-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.68-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.69-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.69-googletv.apk"
   },
   "phone": {
     "versionCode": 111,
