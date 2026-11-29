@@ -1,11 +1,11 @@
 {
-  "versionCode": 112,
-  "versionName": "3.9.68",
-  "notes": "Chaînes sans guide (NRJ 12, Box Office, Oranger…) : « Programme non communiqué par la chaîne ». Comprend la 3.9.67 : plus aucun logo manquant, guide des versions SD, Ciné+ OCS.",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.68-mibox.apk",
+  "versionCode": 115,
+  "versionName": "3.9.71",
+  "notes": "Parler comprend mieux : « Canal+ », « mets-moi… » (même compris « mais… »), et un nom de chaîne mal entendu à une lettre près. Le bouton Xiaomi TV+ garde sa fonction. Aperçu du Direct en 16/9 sans image coupée, « Programme non communiqué » quand le guide est vide.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.71-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.68-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.68-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.71-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.71-googletv.apk"
   },
   "phone": {
     "versionCode": 111,
