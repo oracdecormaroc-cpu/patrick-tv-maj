@@ -1,11 +1,11 @@
 {
-  "versionCode": 129,
-  "versionName": "3.9.85",
-  "notes": "Parler : « beIN Sport UHD / HD / SD » ouvre bien la qualité demandée (même compris « Bing Sport »). Parler : « One Piece VOSTFR série » trouvé (VOSTFR, VF, sous-titré compris, même épelé). Une série n'est plus lancée d'office : toutes les séries trouvées s'affichent en mur, français d'abord puis VOSTFR. Parler : chaque demande repart de zéro (One Piece redemande film ou série), comparé aux vrais t",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.85-mibox.apk",
+  "versionCode": 130,
+  "versionName": "3.9.86",
+  "notes": "Parler : plusieurs séries (One Piece) : la liste de toutes les séries s'affiche dans la fenêtre Parler, celle choisie s'ouvre directement. beIN Sport UHD/HD/SD respecté. Parler : « One Piece VOSTFR série » trouvé (VOSTFR, VF, sous-titré compris, même épelé). Une série n'est plus lancée d'office : toutes les séries trouvées s'affichent en mur, français d'abord puis VOSTFR. Parler : chaque demande repart de zéro (One P",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.86-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.85-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.85-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.86-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.86-googletv.apk"
   },
   "phone": {
     "versionCode": 111,
