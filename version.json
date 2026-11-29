@@ -1,11 +1,11 @@
 {
-  "versionCode": 118,
-  "versionName": "3.9.74",
-  "notes": "Le Direct se rouvre sur Français TNT HD chaque fois que tu relances l'appli depuis l'accueil, même si elle était restée en mémoire. Pour changer : Réglages → Lecteur → Catégorie au démarrage.",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.74-mibox.apk",
+  "versionCode": 119,
+  "versionName": "3.9.75",
+  "notes": "Parler : quand tu reviens du plein écran, la liste s'ouvre sur la chaîne que tu as dictée, dans sa catégorie et sa langue (M6 dans Français TNT HD, 2M dans Maroc…). Le Direct se rouvre sur Français TNT HD chaque fois que tu relances l'appli depuis l'accueil, même si elle était restée en mémoire. Pour changer : Réglages → Lecteur → Catégorie au démarrage.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.75-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.74-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.74-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.75-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.75-googletv.apk"
   },
   "phone": {
     "versionCode": 111,
