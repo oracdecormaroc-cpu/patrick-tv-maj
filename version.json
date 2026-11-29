@@ -1,11 +1,11 @@
 {
-  "versionCode": 114,
-  "versionName": "3.9.70",
-  "notes": "Le bouton « Xiaomi TV+ » de la télécommande lance la recherche vocale « Parler », même hors de Patrick TV. Aperçu du Direct en 16/9 sans image coupée, « Programme non communiqué » quand le guide est vide.",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.70-mibox.apk",
+  "versionCode": 115,
+  "versionName": "3.9.71",
+  "notes": "Aperçu du Direct en 16/9 sans image coupée, « Programme non communiqué » quand le guide est vide. Le bouton Xiaomi TV+ garde sa fonction ; la recherche vocale reste dans le menu ≡ → Parler.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.71-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.70-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.70-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.71-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.71-googletv.apk"
   },
   "phone": {
     "versionCode": 111,
