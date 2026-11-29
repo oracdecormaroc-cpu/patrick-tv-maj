@@ -1,11 +1,11 @@
 {
-  "versionCode": 132,
-  "versionName": "3.9.88",
-  "notes": "Parler : le micro en haut de la liste des résultats est un bouton (▲ puis OK) pour redemander autre chose. Menu de gauche mieux réparti sur toute la hauteur. Parler : tous les résultats (films et séries) s'affichent dans la fenêtre Parler, plus de « Voir les N résultats ». Parler : plusieurs séries (One Piece) : la liste de toutes les séries s'affiche dans la fenêtre Parler, celle choisie s'ouvre directem",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.88-mibox.apk",
+  "versionCode": 133,
+  "versionName": "3.9.89",
+  "notes": "Films et séries : quand l'image se fige mais que le son continue, l'image repart toute seule en 3 s. Fichiers .ts (animés) mieux lus.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.89-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.88-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.88-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.89-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.89-googletv.apk"
   },
   "phone": {
     "versionCode": 111,
