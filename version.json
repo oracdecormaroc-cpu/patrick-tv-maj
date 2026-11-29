@@ -1,11 +1,11 @@
 {
-  "versionCode": 105,
-  "versionName": "3.9.61",
-  "notes": "Barre d'avancement forcée sur les films qui n'en avaient pas : on peut maintenant avancer et reculer. Badge replay rond et jaune dans le bandeau des chaînes. « Même genre » plus précis.",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.61-mibox.apk",
+  "versionCode": 108,
+  "versionName": "3.9.64",
+  "notes": "Recherche vocale : appuie sur le micro de la télécommande et dis « TF1 » ou « Saw » (à activer une fois : Réglages → Lecteur → Bouton micro). Chaîne de secours automatique si une chaîne coupe. « Même genre » ne propose plus que du français ou du VOSTFR. La liste « Ensuite » n'est plus jamais coupée et sans doublons. Fenêtres de tri et de choix aux couleurs de l'appli. Mi Box en 50 Hz, son Dolby égalisé.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.64-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.61-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.61-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.64-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.64-googletv.apk"
   },
   "phone": {
     "versionCode": 111,
