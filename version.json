@@ -1,11 +1,11 @@
 {
-  "versionCode": 104,
-  "versionName": "3.9.60",
-  "notes": "Guide TV plus rapide : le guide de secours d'internet s'affiche en quelques secondes, et « Recharger les chaînes » n'efface plus le guide en attendant le nouveau.",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.60-mibox.apk",
+  "versionCode": 105,
+  "versionName": "3.9.61",
+  "notes": "Barre d'avancement forcée sur les films qui n'en avaient pas : on peut maintenant avancer et reculer. Badge replay rond et jaune dans le bandeau des chaînes.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.61-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.60-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.60-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.61-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.61-googletv.apk"
   },
   "phone": {
     "versionCode": 111,
