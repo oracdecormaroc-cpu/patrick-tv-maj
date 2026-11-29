@@ -1,11 +1,11 @@
 {
-  "versionCode": 117,
-  "versionName": "3.9.73",
-  "notes": "Films et séries : l'écran se cale sur la fréquence du film sur les deux télés, avec un message si la télé refuse (mouvements de caméra plus fluides). Images perdues signalées. Logos : le vrai logo d'une chaîne passe toujours en premier. S'il ne s'affiche pas, l'appli prend celui d'une autre version de la chaîne ou le cherche sur internet, et ne dessine une pastille qu'en dernier recours. Dès que le vrai logo revient, il remplace la pastille tout seul.",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.73-mibox.apk",
+  "versionCode": 118,
+  "versionName": "3.9.74",
+  "notes": "Le Direct se rouvre sur Français TNT HD chaque fois que tu relances l'appli depuis l'accueil, même si elle était restée en mémoire. Pour changer : Réglages → Lecteur → Catégorie au démarrage.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.74-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.73-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.73-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.74-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.74-googletv.apk"
   },
   "phone": {
     "versionCode": 111,
