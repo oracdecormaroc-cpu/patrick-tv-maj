@@ -1,11 +1,11 @@
 {
-  "versionCode": 103,
-  "versionName": "3.9.59",
-  "notes": "Nouveau dans Réglages → Sources : « Recharger le guide TV » (seulement les programmes) et « Guide de secours sur internet », qui complète tout seul les chaînes sans programme.",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.59-mibox.apk",
+  "versionCode": 104,
+  "versionName": "3.9.60",
+  "notes": "Guide TV plus rapide : le guide de secours d'internet s'affiche en quelques secondes, et « Recharger les chaînes » n'efface plus le guide en attendant le nouveau.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.60-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.59-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.59-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.60-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.60-googletv.apk"
   },
   "phone": {
     "versionCode": 111,
