@@ -1,11 +1,11 @@
 {
-  "versionCode": 122,
-  "versionName": "3.9.78",
-  "notes": "Parler : seulement des titres en français, « reprends » relance le dernier film vu, réponse bien plus rapide (Canal+ depuis le direct), le son de la chaîne baisse pendant que tu parles. Case 🎤 Parler dans la barre du direct (OK). « Reprends le film Saw » : le film se relance là où il s'était arrêté. Aperçu du Direct en pleine largeur, image entière. Parler depuis un film vers une chaîne : le film s'arrête vraiment (plus de son en arrière-plan). Nouveau rond 🎤 Parler dans le lecteur des films et séries (OK puis ▶) : le film se met en pause, Retour le fait reprendre. Parler : quand tu reviens du plein écran, la liste s'ouvre sur la chaîne que tu as dictée, dans sa catégorie et sa langue (M6 dans Français TNT HD, 2M dans Maroc…). Le Direct se rouvre sur Français TNT HD chaque fois que tu relances l'appli depuis l'accueil, même si elle était restée en mémoire. Pour changer : Réglages → Lecteur → Catégorie au démarrage.",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.78-mibox.apk",
+  "versionCode": 123,
+  "versionName": "3.9.79",
+  "notes": "Sur la fiche d'un film ou d'une série, 3 ronds dorés sous les boutons : 📺 Live TV, 🎞️ Séries (ou 🎬 Films sur une série) et 🎤 Parler. Parler : seulement des titres en français, « reprends » relance le dernier film vu, réponse bien plus rapide (Canal+ depuis le direct), le son de la chaîne baisse pendant que tu parles. Case 🎤 Parler dans la barre du direct (OK). « Reprends le film Saw » : le film se relance là où il s'était arrêté. Aperçu du Direct en pleine largeur, image entière. Parler depuis un film vers une chaîne : le film s'arrête vraiment (plus de son en arrière-plan). Nouveau rond 🎤 Parler dans le lecteur des films et séries (OK puis ▶) : le film se met en pause, Retour le fait reprendre. Parler : quand tu reviens du plein écran, la liste s'ouvre sur la chaîne que tu as dictée, dans sa catégorie et sa langue (M6 dans Français TNT HD, 2M dans Maroc…). Le Direct se rouvre sur Français TNT HD chaque fois que tu relances l'appli depuis l'accueil, même si elle était restée en mémoire. Pour changer : Réglages → Lecteur → Catégorie au démarrage.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.79-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.78-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.78-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.79-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.79-googletv.apk"
   },
   "phone": {
     "versionCode": 111,
