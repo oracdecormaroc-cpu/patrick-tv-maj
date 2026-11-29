@@ -1,11 +1,11 @@
 {
-  "versionCode": 108,
-  "versionName": "3.9.64",
-  "notes": "Recherche vocale : appuie sur le micro de la télécommande et dis « TF1 » ou « Saw » (à activer une fois : Réglages → Lecteur → Bouton micro). Chaîne de secours automatique si une chaîne coupe. « Même genre » ne propose plus que du français ou du VOSTFR. La liste « Ensuite » n'est plus jamais coupée et sans doublons. Fenêtres de tri et de choix aux couleurs de l'appli. Mi Box en 50 Hz, son Dolby égalisé.",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.64-mibox.apk",
+  "versionCode": 109,
+  "versionName": "3.9.65",
+  "notes": "Nouvelle entrée « 🎤 Parler » dans le menu (touche ≡, sous Rechercher) : la recherche vocale s'ouvre directement, sans rien à activer.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.65-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.64-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.64-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.65-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.65-googletv.apk"
   },
   "phone": {
     "versionCode": 111,
