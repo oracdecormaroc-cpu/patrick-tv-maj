@@ -1,11 +1,11 @@
 {
-  "versionCode": 105,
-  "versionName": "3.9.61",
-  "notes": "Barre d'avancement forcée sur les films qui n'en avaient pas : on peut maintenant avancer et reculer. Badge replay rond et jaune dans le bandeau des chaînes. « Même genre » plus précis.",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.61-mibox.apk",
+  "versionCode": 106,
+  "versionName": "3.9.62",
+  "notes": "Mi Box : écran en 50 Hz dès le lancement (images plus fluides, plus d'écran noir en zappant) et films calés en 24 Hz. Volume égalisé aussi sur les chaînes en Dolby. Lecture tunnelée sur la Google TV. Flammes des cadres figées, « Mode performance » retiré.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.62-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.61-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.61-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.62-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.62-googletv.apk"
   },
   "phone": {
     "versionCode": 111,
