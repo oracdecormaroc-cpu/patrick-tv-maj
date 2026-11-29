@@ -1,7 +1,7 @@
 {
   "versionCode": 115,
   "versionName": "3.9.71",
-  "notes": "Aperçu du Direct en 16/9 sans image coupée, « Programme non communiqué » quand le guide est vide. Le bouton Xiaomi TV+ garde sa fonction ; la recherche vocale reste dans le menu ≡ → Parler.",
+  "notes": "Parler comprend mieux : « Canal+ », « mets-moi… » (même compris « mais… »), et un nom de chaîne mal entendu à une lettre près. Le bouton Xiaomi TV+ garde sa fonction. Aperçu du Direct en 16/9 sans image coupée, « Programme non communiqué » quand le guide est vide.",
   "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.71-mibox.apk",
   "apks": {
     "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.71-mibox.apk",
