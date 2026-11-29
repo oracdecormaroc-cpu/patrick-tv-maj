@@ -1,11 +1,11 @@
 {
-  "versionCode": 109,
-  "versionName": "3.9.65",
-  "notes": "Nouvelle entrée « 🎤 Parler » dans le menu (touche ≡, sous Rechercher) : la recherche vocale s'ouvre directement, sans rien à activer.",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.65-mibox.apk",
+  "versionCode": 111,
+  "versionName": "3.9.67",
+  "notes": "Plus aucun trou : chaque chaîne a un logo (repris d'une autre version de la chaîne, trouvé sur internet, sinon dessiné avec son nom), les versions SD reprennent le guide des HD, Ciné OCS a son programme. Chaînes en boucle (Box Office, Oranger…) : titre du film demandé au fournisseur. Comprend aussi tout ce qui était prévu en 3.9.66.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.67-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.65-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.65-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.67-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.67-googletv.apk"
   },
   "phone": {
     "versionCode": 111,
