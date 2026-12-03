@@ -1,11 +1,11 @@
 {
-  "versionCode": 137,
-  "versionName": "3.9.93",
-  "notes": "Films et Séries : le cadre de sélection ne disparaît plus et le mur ne se mélange plus après une recherche ; la recherche reste en place pendant qu'on se balade. Films : retours en arrière et images figées mieux rattrapés.",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.93-mibox.apk",
+  "versionCode": 138,
+  "versionName": "3.9.94",
+  "notes": "Films et Séries : le mur d'affiches ne recule plus d'une rangée quand on se déplace ; le cadre de sélection reste toujours à l'écran.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.94-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.93-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.93-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.94-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.94-googletv.apk"
   },
   "phone": {
     "versionCode": 114,
