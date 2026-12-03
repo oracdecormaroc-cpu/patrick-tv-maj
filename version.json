@@ -1,11 +1,11 @@
 {
-  "versionCode": 135,
-  "versionName": "3.9.91",
-  "notes": "Lecture tunnelée automatique : coupée toute seule pour les fichiers .ts et pour les titres où elle a figé l'image (mémorisé par série), gardée partout ailleurs.",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.91-mibox.apk",
+  "versionCode": 137,
+  "versionName": "3.9.93",
+  "notes": "Films et Séries : le cadre de sélection ne disparaît plus et le mur ne se mélange plus après une recherche ; la recherche reste en place pendant qu'on se balade. Films : retours en arrière et images figées mieux rattrapés.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.93-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.91-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.91-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.93-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.93-googletv.apk"
   },
   "phone": {
     "versionCode": 114,
