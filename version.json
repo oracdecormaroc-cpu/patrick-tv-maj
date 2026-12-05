@@ -1,11 +1,11 @@
 {
-  "versionCode": 138,
-  "versionName": "3.9.94",
-  "notes": "Films et Séries : le mur d'affiches ne recule plus d'une rangée quand on se déplace ; le cadre de sélection reste toujours à l'écran.",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.94-mibox.apk",
+  "versionCode": 139,
+  "versionName": "3.9.95",
+  "notes": "Son métallique sur une chaîne (Syfy, TF1 UHD…) : touche OK → « Son abîmé sur cette version : en changer ». L'appli passe sur une autre version de la chaîne et ne relance plus jamais celle au son abîmé.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.95-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.94-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.94-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.95-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.95-googletv.apk"
   },
   "phone": {
     "versionCode": 114,
