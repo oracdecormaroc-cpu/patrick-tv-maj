@@ -1,11 +1,11 @@
 {
-  "versionCode": 139,
-  "versionName": "3.9.95",
-  "notes": "Son métallique sur une chaîne (Syfy, TF1 UHD…) : touche OK → « Son abîmé sur cette version : en changer ». L'appli passe sur une autre version de la chaîne et ne relance plus jamais celle au son abîmé.",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.95-mibox.apk",
+  "versionCode": 140,
+  "versionName": "3.9.96",
+  "notes": "Fini le son métallique : les versions HEVC et 4K (son abîmé chez le fournisseur) sont évitées d'office (Réglages → Lecteur « Éviter les versions HEVC et 4K »). Films et séries : quand le serveur coupe, l'appli réessaie toute seule toutes les 5 s au lieu d'afficher « Lecture impossible ».",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.96-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.95-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.95-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.96-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.96-googletv.apk"
   },
   "phone": {
     "versionCode": 114,
