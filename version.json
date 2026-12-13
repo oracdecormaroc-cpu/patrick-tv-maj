@@ -1,11 +1,11 @@
 {
-  "versionCode": 141,
-  "versionName": "3.9.97",
-  "notes": "Films et séries : date de mise en ligne chez le fournisseur. Sur une série, « 🆕 Dernier épisode : … · ajouté le … » et « Ajouté le … » sous chaque épisode ; sur un film, « Ajouté le … ». Badge NOUVEAU pendant 7 jours sur les épisodes et les affiches. Inclut aussi la 3.9.96 (versions HEVC/4K au son métallique évitées, films relancés tout seuls quand le serveur coupe).",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.97-mibox.apk",
+  "versionCode": 142,
+  "versionName": "3.9.98",
+  "notes": "Séries : le bouton « Passer le générique » devient un rond doré avec son étiquette. Au lancement d'un film ou d'un épisode, plus de clignotement : l'image attend que la télé ait changé de fréquence, un seul écran noir propre. Inclut la 3.9.97 (date de mise en ligne des films et épisodes, badge NOUVEAU).",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.98-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.97-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.97-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.98-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.98-googletv.apk"
   },
   "phone": {
     "versionCode": 114,
