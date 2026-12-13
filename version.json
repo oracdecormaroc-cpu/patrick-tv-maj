@@ -1,11 +1,11 @@
 {
-  "versionCode": 142,
-  "versionName": "3.9.98",
-  "notes": "Séries : le bouton « Passer le générique » devient un rond doré avec son étiquette. Au lancement d'un film ou d'un épisode, plus de clignotement : l'image attend que la télé ait changé de fréquence, un seul écran noir propre. Inclut la 3.9.97 (date de mise en ligne des films et épisodes, badge NOUVEAU).",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.98-mibox.apk",
+  "versionCode": 143,
+  "versionName": "3.9.99",
+  "notes": "Films et séries : fini l'image qui s'arrête et repart toute seule toutes les 10 secondes (le surveillant d'image figée ne voyait plus les images depuis la 3.9.98 et relançait la lecture pour rien).",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.99-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.98-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.98-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.99-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.99-googletv.apk"
   },
   "phone": {
     "versionCode": 114,
