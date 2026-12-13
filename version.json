@@ -1,11 +1,11 @@
 {
-  "versionCode": 147,
-  "versionName": "3.10.3",
-  "notes": "Films et séries : quand tu avances ou recules, rond jaune ⏩/⏪ avec le temps et une barre de feu. Le bouton « Passer le générique » reste affiché 5 secondes.",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.3-mibox.apk",
+  "versionCode": 148,
+  "versionName": "3.10.4",
+  "notes": "Films : quand un film existe en plusieurs copies (4K, FHD, HD, VF, VOSTFR…), la recherche les regroupe sur une seule affiche « N versions ». « Regarder » lance la meilleure version française, et « ⇄ Versions » montre la liste avec la qualité, la langue, les codecs et la taille pour choisir. Si une version ne répond plus, la suivante prend le relais.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.4-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.3-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.3-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.4-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.4-googletv.apk"
   },
   "phone": {
     "versionCode": 114,
