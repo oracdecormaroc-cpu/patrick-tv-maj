@@ -1,11 +1,11 @@
 {
-  "versionCode": 152,
-  "versionName": "3.10.8",
-  "notes": "Direct : zapping en rafale. Un appui sur ▲▼ change de chaîne tout de suite ; si tu appuies plusieurs fois de suite (ou si tu gardes le doigt), le bandeau défile et la chaîne se lance quand tu t'arrêtes, sans ouvrir une connexion par chaîne. Contient aussi la 3.10.7 : films et séries : pendant le générique de fin, une carte « Épisode suivant » apparaît (OK pour le lancer, Retour pour finir le générique), l'épisode suivant démarre tout de suite (son début est téléchargé à l'avance), ton choix de langue et de sous-titres vaut pour toute la série, revenir en arrière après une grande avance ne recharge plus, et la position de reprise est notée toutes les 30 s.",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.8-mibox.apk",
+  "versionCode": 153,
+  "versionName": "3.10.9",
+  "notes": "Séries : la carte « Épisode suivant » apprend le générique de fin de chaque série (quand tu passes à l'épisode suivant pendant le générique, elle apparaîtra à ce moment-là aux épisodes suivants). Sinon elle apparaît 20 s avant la fin, réglable dans Réglages → Lecteur (40, 30, 20 ou 10 s).",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.9-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.8-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.8-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.9-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.9-googletv.apk"
   },
   "phone": {
     "versionCode": 114,
