@@ -1,11 +1,11 @@
 {
-  "versionCode": 146,
-  "versionName": "3.10.2",
-  "notes": "Films et séries : quand le serveur envoie moins vite que le film, la connexion est renouvelée toute seule dès que la réserve passe sous 20 s (le serveur repart vite sur une connexion neuve), avant que l'image bloque.",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.2-mibox.apk",
+  "versionCode": 147,
+  "versionName": "3.10.3",
+  "notes": "Films et séries : quand tu avances ou recules, rond jaune ⏩/⏪ avec le temps et une barre de feu. Le bouton « Passer le générique » reste affiché 5 secondes.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.3-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.2-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.2-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.3-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.3-googletv.apk"
   },
   "phone": {
     "versionCode": 114,
