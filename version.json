@@ -1,7 +1,7 @@
 {
   "versionCode": 151,
   "versionName": "3.10.7",
-  "notes": "Films et séries : l'épisode suivant démarre tout de suite (son début est téléchargé à l'avance), ton choix de langue et de sous-titres vaut pour toute la série, revenir en arrière après une grande avance ne recharge plus, et la position de reprise est notée toutes les 30 s (même après une coupure de courant).",
+  "notes": "Films et séries : pendant le générique de fin, une carte « Épisode suivant » apparaît (OK pour le lancer, Retour pour finir le générique), l'épisode suivant démarre tout de suite (son début est téléchargé à l'avance), ton choix de langue et de sous-titres vaut pour toute la série, revenir en arrière après une grande avance ne recharge plus, et la position de reprise est notée toutes les 30 s.",
   "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.7-mibox.apk",
   "apks": {
     "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.7-mibox.apk",
