@@ -1,11 +1,11 @@
 {
-  "versionCode": 149,
-  "versionName": "3.10.5",
-  "notes": "Films : quand tu dictes un film avec « Parler », la fenêtre « Choisir la version » s'ouvre avec toutes les copies du serveur (4K, FHD, VF, VOSTFR…). Pour les films, la 4K passe maintenant en premier (« Éviter HEVC et 4K » ne vaut plus que pour les chaînes ; nouveau réglage « Films : éviter aussi la 4K »).",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.5-mibox.apk",
+  "versionCode": 150,
+  "versionName": "3.10.6",
+  "notes": "L'appli s'ouvre toujours sur Français TNT HD dans le Direct, aussi sur la grande télé (avant elle restait sur Favoris quand on revenait par la touche Accueil ou après « Qui regarde ? »). Films : quand tu dictes un film avec « Parler », la fenêtre « Choisir la version » s'ouvre avec toutes les copies du serveur (4K, FHD, VF, VOSTFR…). Pour les films, la 4K passe maintenant en premier (« Éviter HEVC et 4K » ne vaut plus que pour les chaînes ; nouveau réglage « Films : éviter aussi la 4K »).",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.6-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.5-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.5-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.6-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.6-googletv.apk"
   },
   "phone": {
     "versionCode": 114,
