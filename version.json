@@ -1,11 +1,11 @@
 {
-  "versionCode": 143,
-  "versionName": "3.9.99",
-  "notes": "Films et séries : fini l'image qui s'arrête et repart toute seule toutes les 10 secondes (le surveillant d'image figée ne voyait plus les images depuis la 3.9.98 et relançait la lecture pour rien).",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.99-mibox.apk",
+  "versionCode": 144,
+  "versionName": "3.10.0",
+  "notes": "Films et séries plus fluides quand le serveur est lent : après un blocage, une seule pause le temps de reprendre de l'avance (au lieu de repartir et rebloquer), connexion rouverte toute seule si le serveur se tait 3 s, téléchargements de fond freinés pendant un film. Inclut la 3.9.99 (plus de relances d'image toutes les 10 s).",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.0-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.99-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.99-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.0-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.0-googletv.apk"
   },
   "phone": {
     "versionCode": 114,
