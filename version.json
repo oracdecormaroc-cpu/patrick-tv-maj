@@ -1,11 +1,11 @@
 {
-  "versionCode": 144,
-  "versionName": "3.10.0",
-  "notes": "Films et séries plus fluides quand le serveur est lent : après un blocage, une seule pause le temps de reprendre de l'avance (au lieu de repartir et rebloquer), connexion rouverte toute seule si le serveur se tait 3 s, téléchargements de fond freinés pendant un film. Inclut la 3.9.99 (plus de relances d'image toutes les 10 s).",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.0-mibox.apk",
+  "versionCode": 145,
+  "versionName": "3.10.1",
+  "notes": "Films et séries : quand le serveur ralentit et que la réserve du lecteur fond, la connexion est renouvelée toute seule (comme quand tu avances d'un cran à la télécommande), sans toucher à l'image. Démarrage des épisodes plus rapide, et mesure des saccades corrigée pour les écrans en 24 Hz.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.1-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.0-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.0-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.1-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.1-googletv.apk"
   },
   "phone": {
     "versionCode": 114,
