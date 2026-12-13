@@ -1,11 +1,11 @@
 {
-  "versionCode": 148,
-  "versionName": "3.10.4",
-  "notes": "Films : quand un film existe en plusieurs copies (4K, FHD, HD, VF, VOSTFR…), la recherche les regroupe sur une seule affiche « N versions ». « Regarder » lance la meilleure version française, et « ⇄ Versions » montre la liste avec la qualité, la langue, les codecs et la taille pour choisir. Si une version ne répond plus, la suivante prend le relais.",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.4-mibox.apk",
+  "versionCode": 149,
+  "versionName": "3.10.5",
+  "notes": "Films : quand tu dictes un film avec « Parler », la fenêtre « Choisir la version » s'ouvre avec toutes les copies du serveur (4K, FHD, VF, VOSTFR…). Pour les films, la 4K passe maintenant en premier (« Éviter HEVC et 4K » ne vaut plus que pour les chaînes ; nouveau réglage « Films : éviter aussi la 4K »).",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.5-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.4-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.4-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.5-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.5-googletv.apk"
   },
   "phone": {
     "versionCode": 114,
