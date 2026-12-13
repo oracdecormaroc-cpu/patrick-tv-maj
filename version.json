@@ -1,11 +1,11 @@
 {
-  "versionCode": 140,
-  "versionName": "3.9.96",
-  "notes": "Fini le son métallique : les versions HEVC et 4K (son abîmé chez le fournisseur) sont évitées d'office (Réglages → Lecteur « Éviter les versions HEVC et 4K »). Films et séries : quand le serveur coupe, l'appli réessaie toute seule toutes les 5 s au lieu d'afficher « Lecture impossible ».",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.96-mibox.apk",
+  "versionCode": 141,
+  "versionName": "3.9.97",
+  "notes": "Films et séries : date de mise en ligne chez le fournisseur. Sur une série, « 🆕 Dernier épisode : … · ajouté le … » et « Ajouté le … » sous chaque épisode ; sur un film, « Ajouté le … ». Badge NOUVEAU pendant 7 jours sur les épisodes et les affiches. Inclut aussi la 3.9.96 (versions HEVC/4K au son métallique évitées, films relancés tout seuls quand le serveur coupe).",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.97-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.96-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.96-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.97-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.9.97-googletv.apk"
   },
   "phone": {
     "versionCode": 114,
