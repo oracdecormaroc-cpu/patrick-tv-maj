@@ -8,16 +8,16 @@
     "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.9-googletv.apk"
   },
   "phone": {
-    "versionCode": 114,
-    "versionName": "1.2",
-    "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-telephone-1.2.apk",
-    "notes": "Guide de secours sur internet et bouton « Recharger le guide TV », logos complétés, chaîne de secours (autre version quand une chaîne coupe), « Même genre » en français/VOSTFR seulement, image figée relancée toute seule."
+    "versionCode": 115,
+    "versionName": "1.3",
+    "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-telephone-1.3.apk",
+    "notes": "Nouveautés de la box : carte « Épisode suivant » qui apprend le générique de chaque série, bouton « Passer le générique », langue et sous-titres retenus pour toute la série, reprise notée toutes les 30 s, épisode suivant préchargé, connexion renouvelée quand le serveur ralentit, films relancés tout seuls quand le serveur coupe, copies d'un même film regroupées (« ⇄ Versions », meilleure version française), date de mise en ligne et badge NOUVEAU, zapping en rafale, version au son abîmé écartée."
   },
   "windows": {
-    "versionCode": 120,
-    "versionName": "1.2.0",
-    "jar": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/windows/patrick-tv-1.2.0.jar",
-    "sha256": "ee67da384f0f1fc12d03acfe2b7f9966170c8aba802e4195861072a910c5f644",
-    "notes": "Guide de secours sur internet et bouton « Recharger le guide TV », logos complétés (pastille avec le nom sinon), chaîne de secours (autre version quand une chaîne coupe), « Même genre » en français/VOSTFR seulement, Français TNT HD bien trouvé au démarrage."
+    "versionCode": 130,
+    "versionName": "1.3.0",
+    "jar": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/windows/patrick-tv-1.3.0.jar",
+    "sha256": "ea36ee0962f63fbada0cb79228a6fa4b6f3cbce34d2015952725700ddb92616e",
+    "notes": "Nouveautés de la box : carte « Épisode suivant » (Entrée) qui apprend le générique de chaque série, « Passer le générique » (touche S), langue et sous-titres retenus pour toute la série, reprise notée toutes les 30 s, films relancés tout seuls quand le serveur coupe, copies d'un même film regroupées (« ⇄ Versions »), date de mise en ligne et badge NOUVEAU, zapping en rafale, touche S sur une chaîne au son abîmé."
   }
 }
