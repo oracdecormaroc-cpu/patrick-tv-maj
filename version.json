@@ -1,11 +1,11 @@
 {
-  "versionCode": 154,
-  "versionName": "3.10.10",
-  "notes": "Séries : quand le bouton « Passer le générique » apparaît, il est déjà sélectionné : un appui sur OK saute le générique. Il reste affiché 10 secondes.",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.10-mibox.apk",
+  "versionCode": 155,
+  "versionName": "3.10.11",
+  "notes": "Films et séries : la fréquence de l'image est maintenant mesurée même en lecture tunnelée, pour que l'écran se cale sur le film (24 Hz) et que les mouvements de caméra ne saccadent plus. Si la télé n'a pas le 24 Hz dans sa définition actuelle, une autre définition qui l'a est utilisée.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.11-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.10-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.10-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.11-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.11-googletv.apk"
   },
   "phone": {
     "versionCode": 115,
