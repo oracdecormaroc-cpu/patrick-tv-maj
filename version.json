@@ -1,11 +1,11 @@
 {
-  "versionCode": 153,
-  "versionName": "3.10.9",
-  "notes": "Séries : la carte « Épisode suivant » apprend le générique de fin de chaque série (quand tu passes à l'épisode suivant pendant le générique, elle apparaîtra à ce moment-là aux épisodes suivants). Sinon elle apparaît 20 s avant la fin, réglable dans Réglages → Lecteur (40, 30, 20 ou 10 s).",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.9-mibox.apk",
+  "versionCode": 154,
+  "versionName": "3.10.10",
+  "notes": "Séries : quand le bouton « Passer le générique » apparaît, il est déjà sélectionné : un appui sur OK saute le générique. Il reste affiché 10 secondes.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.10-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.9-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.9-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.10-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.10-googletv.apk"
   },
   "phone": {
     "versionCode": 115,
