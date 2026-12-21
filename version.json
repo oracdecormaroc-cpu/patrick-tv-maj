@@ -1,11 +1,11 @@
 {
-  "versionCode": 156,
-  "versionName": "3.10.12",
-  "notes": "Parler : la dictée comprend maintenant la darija marocaine, l'arabe classique et l'anglais. Dans la fenêtre « Je t'écoute… », ◀ ▶ choisit la langue (Auto, Français, Darija, Arabe classique, English), gardée pour la prochaine fois. Recherche : tu peux taper en arabe, les titres écrits en lettres latines sont trouvés aussi (الجزيرة → Al Jazeera).",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.12-mibox.apk",
+  "versionCode": 157,
+  "versionName": "3.10.13",
+  "notes": "Parler en darija, arabe classique ou anglais : la série, le film ou la chaîne qui correspond s'ouvre directement. Les séries arabes sont cherchées tout de suite, et les titres dits à l'arabe (وتقابل حبيب, لا كازا دي بابيل) retrouvent leur nom en lettres latines.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.13-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.12-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.12-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.13-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.13-googletv.apk"
   },
   "phone": {
     "versionCode": 115,
