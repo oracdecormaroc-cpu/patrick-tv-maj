@@ -1,11 +1,11 @@
 {
-  "versionCode": 157,
-  "versionName": "3.10.13",
-  "notes": "Parler en darija, arabe classique ou anglais : la série, le film ou la chaîne qui correspond s'ouvre directement. Les séries arabes sont cherchées tout de suite, et les titres dits à l'arabe (وتقابل حبيب, لا كازا دي بابيل) retrouvent leur nom en lettres latines.",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.13-mibox.apk",
+  "versionCode": 158,
+  "versionName": "3.10.14",
+  "notes": "Parler : la fenêtre attend que tu choisisses la langue (◀ ▶), l'écoute commence sur OK. Nouveau : IA gratuite Groq (Réglages → Parler) qui trouve le vrai titre quand tu parles en darija, en arabe ou en anglais.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.14-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.13-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.13-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.14-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.14-googletv.apk"
   },
   "phone": {
     "versionCode": 115,
