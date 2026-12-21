@@ -1,11 +1,11 @@
 {
-  "versionCode": 159,
-  "versionName": "3.10.15",
-  "notes": "Parler : en mode Auto avec la clé Groq, l'IA Whisper reconnaît seule la langue (darija, arabe, français, anglais). Plus de titres sans rapport pour une phrase en arabe, et la page Recherche ne s'ouvre plus à la place de Parler.",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.15-mibox.apk",
+  "versionCode": 160,
+  "versionName": "3.10.16",
+  "notes": "Parler : en darija ou en arabe, seulement les films, séries et chaînes arabes ; en anglais, seulement les anglais. Avec la clé Groq, seul le titre trouvé par l'IA s'ouvre, sinon l'appli dit qu'il n'est pas dans ton catalogue (plus de titre au hasard).",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.16-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.15-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.15-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.16-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.16-googletv.apk"
   },
   "phone": {
     "versionCode": 115,
