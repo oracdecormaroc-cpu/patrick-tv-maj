@@ -1,11 +1,11 @@
 {
-  "versionCode": 184,
-  "versionName": "3.10.40",
-  "notes": "Nouveau bouton « Couper l'autre TV » dans le menu : l'autre télé de la maison arrête sa lecture et te rend la connexion. Parler plus rapide et plus fiable. Réglage des basses depuis l'accueil de la 65 pouces.",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.40-mibox.apk",
+  "versionCode": 196,
+  "versionName": "3.10.52",
+  "notes": "Parler : micro de la télécommande (tiens le bouton micro), petit bip de départ, titres anglais prononcés à la française mieux compris, toujours les versions françaises en premier, plus de titre ouvert au hasard.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.52-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.40-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.40-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.52-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.52-googletv.apk"
   },
   "phone": {
     "versionCode": 115,
@@ -21,9 +21,9 @@
     "notes": "Nouveautés de la box : carte « Épisode suivant » (Entrée) qui apprend le générique de chaque série, « Passer le générique » (touche S), langue et sous-titres retenus pour toute la série, reprise notée toutes les 30 s, films relancés tout seuls quand le serveur coupe, copies d'un même film regroupées (« ⇄ Versions »), date de mise en ligne et badge NOUVEAU, zapping en rafale, touche S sur une chaîne au son abîmé."
   },
   "accueil": {
-    "versionCode": 41,
-    "versionName": "1.1.37",
-    "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-accueil-1.1.37.apk",
-    "notes": "Fenêtre Barre de son (basses, voix claires), témoin de connexion de la barre, bouton Couper l'autre TV, lignes du menu déplaçables."
+    "versionCode": 47,
+    "versionName": "1.1.43",
+    "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-accueil-1.1.43.apk",
+    "notes": "Bouton marche de la barre de son, Réglages avec icônes en couleur, cercle rouge sur l'appli choisie, SmartTube à la place de YouTube."
   }
 }
