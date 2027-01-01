@@ -1,11 +1,11 @@
 {
-  "versionCode": 196,
-  "versionName": "3.10.52",
-  "notes": "Parler : micro de la télécommande (tiens le bouton micro), petit bip de départ, titres anglais prononcés à la française mieux compris, toujours les versions françaises en premier, plus de titre ouvert au hasard.",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.52-mibox.apk",
+  "versionCode": 198,
+  "versionName": "3.10.54",
+  "notes": "Parler : plus de micro sur « Film ou série ? », choix à la télécommande. Retour après un film ou une série ramène dans Films ou Séries (Reprendre), et dans le Live sur les catégories.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.54-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.52-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.52-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.54-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.54-googletv.apk"
   },
   "phone": {
     "versionCode": 115,
@@ -21,9 +21,9 @@
     "notes": "Nouveautés de la box : carte « Épisode suivant » (Entrée) qui apprend le générique de chaque série, « Passer le générique » (touche S), langue et sous-titres retenus pour toute la série, reprise notée toutes les 30 s, films relancés tout seuls quand le serveur coupe, copies d'un même film regroupées (« ⇄ Versions »), date de mise en ligne et badge NOUVEAU, zapping en rafale, touche S sur une chaîne au son abîmé."
   },
   "accueil": {
-    "versionCode": 47,
-    "versionName": "1.1.43",
-    "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-accueil-1.1.43.apk",
-    "notes": "Bouton marche de la barre de son, Réglages avec icônes en couleur, cercle rouge sur l'appli choisie, SmartTube à la place de YouTube."
+    "versionCode": 50,
+    "versionName": "1.1.46",
+    "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-accueil-1.1.46.apk",
+    "notes": "« Mise à jour télé » en rouge quand une mise à jour de la télé attend, bulles météo et mémoire avec un contour net."
   }
 }
