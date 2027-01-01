@@ -1,11 +1,11 @@
 {
-  "versionCode": 160,
-  "versionName": "3.10.16",
-  "notes": "Parler : en darija ou en arabe, seulement les films, séries et chaînes arabes ; en anglais, seulement les anglais. Avec la clé Groq, seul le titre trouvé par l'IA s'ouvre, sinon l'appli dit qu'il n'est pas dans ton catalogue (plus de titre au hasard).",
-  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.16-mibox.apk",
+  "versionCode": 173,
+  "versionName": "3.10.29",
+  "notes": "Liens avec Patrick Accueil (65 pouces) : reprise d'un film ou d'une série en un clic, chaîne lancée depuis l'accueil avec retour sur sa catégorie, Parler qui ouvre directement la dictée. Mémoire libérée quand l'appli passe en arrière-plan.",
+  "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.29-mibox.apk",
   "apks": {
-    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.16-mibox.apk",
-    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.16-googletv.apk"
+    "mibox": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.29-mibox.apk",
+    "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.29-googletv.apk"
   },
   "phone": {
     "versionCode": 115,
@@ -19,5 +19,11 @@
     "jar": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/windows/patrick-tv-1.3.0.jar",
     "sha256": "ea36ee0962f63fbada0cb79228a6fa4b6f3cbce34d2015952725700ddb92616e",
     "notes": "Nouveautés de la box : carte « Épisode suivant » (Entrée) qui apprend le générique de chaque série, « Passer le générique » (touche S), langue et sous-titres retenus pour toute la série, reprise notée toutes les 30 s, films relancés tout seuls quand le serveur coupe, copies d'un même film regroupées (« ⇄ Versions »), date de mise en ligne et badge NOUVEAU, zapping en rafale, touche S sur une chaîne au son abîmé."
+  },
+  "accueil": {
+    "versionCode": 36,
+    "versionName": "1.1.32",
+    "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-accueil-1.1.32.apk",
+    "notes": "Thème Nothing gris, barres Direct / Film / Série, menu noir ou verre, lignes déplaçables, barre de son Bluetooth connectée en un clic et à chaque allumage."
   }
 }
