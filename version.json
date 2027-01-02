@@ -21,9 +21,9 @@
     "notes": "Nouveautés de la box : carte « Épisode suivant » (Entrée) qui apprend le générique de chaque série, « Passer le générique » (touche S), langue et sous-titres retenus pour toute la série, reprise notée toutes les 30 s, films relancés tout seuls quand le serveur coupe, copies d'un même film regroupées (« ⇄ Versions »), date de mise en ligne et badge NOUVEAU, zapping en rafale, touche S sur une chaîne au son abîmé."
   },
   "accueil": {
-    "versionCode": 50,
-    "versionName": "1.1.46",
-    "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-accueil-1.1.46.apk",
-    "notes": "« Mise à jour télé » en rouge quand une mise à jour de la télé attend, bulles météo et mémoire avec un contour net."
+    "versionCode": 52,
+    "versionName": "1.1.48",
+    "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-accueil-1.1.48.apk",
+    "notes": "Barre de son branchée en câble optique : le bouton et le témoin ne passent plus par le Bluetooth."
   }
 }
