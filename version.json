@@ -8,17 +8,17 @@
     "googletv": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-3.10.63-googletv.apk"
   },
   "phone": {
-    "versionCode": 115,
-    "versionName": "1.3",
-    "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-telephone-1.3.apk",
-    "notes": "Nouveautés de la box : carte « Épisode suivant » qui apprend le générique de chaque série, bouton « Passer le générique », langue et sous-titres retenus pour toute la série, reprise notée toutes les 30 s, épisode suivant préchargé, connexion renouvelée quand le serveur ralentit, films relancés tout seuls quand le serveur coupe, copies d'un même film regroupées (« ⇄ Versions », meilleure version française), date de mise en ligne et badge NOUVEAU, zapping en rafale, version au son abîmé écartée."
+    "versionCode": 116,
+    "versionName": "1.4",
+    "apk": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/apk/patrick-tv-telephone-1.4.apk",
+    "notes": "Nouveautés des télés : « Couper l'autre TV » (menu Plus), le téléphone s'arrête quand une télé de la maison le coupe, recherche en arabe qui trouve aussi les titres écrits en lettres latines."
   },
   "windows": {
-    "versionCode": 130,
-    "versionName": "1.3.0",
-    "jar": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/windows/patrick-tv-1.3.0.jar",
-    "sha256": "ea36ee0962f63fbada0cb79228a6fa4b6f3cbce34d2015952725700ddb92616e",
-    "notes": "Nouveautés de la box : carte « Épisode suivant » (Entrée) qui apprend le générique de chaque série, « Passer le générique » (touche S), langue et sous-titres retenus pour toute la série, reprise notée toutes les 30 s, films relancés tout seuls quand le serveur coupe, copies d'un même film regroupées (« ⇄ Versions »), date de mise en ligne et badge NOUVEAU, zapping en rafale, touche S sur une chaîne au son abîmé."
+    "versionCode": 140,
+    "versionName": "1.4.0",
+    "jar": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/windows/patrick-tv-1.4.0.jar",
+    "sha256": "2acd1c92e3a12219ad9438a204f86cb5473d57c027a80064929ba569298df389",
+    "notes": "Nouveautés des télés : « Couper l'autre TV » (Réglages), le PC s'arrête quand une télé de la maison le coupe, Entrée saute le générique au début d'un épisode, recherche sans accents et en arabe."
   },
   "accueil": {
     "versionCode": 64,
