@@ -14,11 +14,11 @@
     "notes": "Nouveautés des télés : « Couper l'autre TV » (menu Plus), le téléphone s'arrête quand une télé de la maison le coupe, recherche en arabe qui trouve aussi les titres écrits en lettres latines."
   },
   "windows": {
-    "versionCode": 140,
-    "versionName": "1.4.0",
-    "jar": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/windows/patrick-tv-1.4.0.jar",
-    "sha256": "2acd1c92e3a12219ad9438a204f86cb5473d57c027a80064929ba569298df389",
-    "notes": "Nouveautés des télés : « Couper l'autre TV » (Réglages), le PC s'arrête quand une télé de la maison le coupe, Entrée saute le générique au début d'un épisode, recherche sans accents et en arabe."
+    "versionCode": 141,
+    "versionName": "1.4.1",
+    "jar": "https://raw.githubusercontent.com/oracdecormaroc-cpu/patrick-tv-maj/HEAD/windows/patrick-tv-1.4.1.jar",
+    "sha256": "6f030c2a7de49d42fb88305f815d5e4654b5b65ace9a2a982d1bc4e1d5ac5437",
+    "notes": "Écran noir corrigé : le serveur de l'abonnement a une adresse IPv6 qui ne répond plus, le lecteur passe maintenant par l'IPv4. Avec les nouveautés de la 1.4.0 (Couper l'autre TV, Entrée saute le générique, recherche sans accents et en arabe)."
   },
   "accueil": {
     "versionCode": 64,
